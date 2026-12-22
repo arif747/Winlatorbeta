@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">WinRunner Lab</string>
+    <string name="nav_architect">Arsitek</string>
+    <string name="nav_inspector">Inspektor</string>
+    <string name="nav_prefix">Prefix</string>
+    <string name="nav_security">Keamanan</string>
+    <string name="nav_testing">Uji</string>
+    <string name="cd_copy_code">Salin kode</string>
+    <string name="cd_share_code">Bagikan kode</string>
+    <string name="cd_hero_banner">Ilustrasi arsitektur kontainer Wine Prefix dan virtualisasi Linux</string>
+    <string name="cd_delete_item">Hapus item</string>
+    <string name="cd_toggle_theme">Ubah tema gelap atau terang</string>
+    <string name="cd_add_prefix">Tambah profil prefix baru</string>
+</resources>

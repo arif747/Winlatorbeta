@@ -1,0 +1,6 @@
+{
+  "name": "WinRunner Lab",
+  "description": "Workbench arsitektur Wine Prefix vs QEMU/KVM, inspektor header PE .exe & SHA-256, generator skrip Ubuntu, dan checklist keamanan Linux.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
